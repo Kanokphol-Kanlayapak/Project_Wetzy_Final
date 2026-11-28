@@ -8,13 +8,6 @@ py -m venv .venv
 .\.venv\Scripts\python.exe -c "import ee; ee.Authenticate()"
 .\.venv\Scripts\python.exe -m uvicorn ml_service.app:app --host 127.0.0.1 --port 8000
 
-*//*cd Backend
-py -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r ml_service\requirements.txt
-# ทำครั้งเดียว ถ้ายังไม่ได้ authorize Google Earth Engine
-.\.venv\Scripts\python.exe -c "import ee; ee.Authenticate()"
-.\.venv\Scripts\python.exe -m uvicorn ml_service.app:app --host 127.0.0.1 --port 8000 *//*
-
 รันเปิดback
 cd Backend
 npm run dev
